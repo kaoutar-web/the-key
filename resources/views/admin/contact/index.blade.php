@@ -42,6 +42,7 @@
                             @endif
                         </td>
                         <td>{{ $message->created_at->format('d/m/Y H:i') }}</td>
+                        
                         <td>
                             <button class="btn btn-primary btn-sm btn-repondre"
                                     data-bs-toggle="modal"
